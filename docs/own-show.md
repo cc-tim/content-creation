@@ -248,15 +248,16 @@ rounds 2/3 **too vivid**; wants **thick outline, doodle, rough tie-down — hand
    6. Target scenarios: working, and the future.
    7. Beyond the tool: what (I guess) will matter more.
 
-   **Resume (paused 2026-11-03):** scene 1 (library 003) is fully drafted, **v10** (0:00–1:09 on Tim's voice v1):
-   `output/own-show/scenes/003-steer-from-anywhere/renders/003_scene1_v10.mp4`, one clip per row in `renders/rows/`; the
-   board's scene 1 card plays it row by row (▶ Play row, loop, ⧉ Pop out). Rows 1–3 OK'd; rows 4–6 on their third round of
-   Tim's notes. **Next:** Tim reviews v10 → apply notes per row. Still open: GuoGuo appears twice during 4c (desk + bench);
-   Tim's faster voice cut (retime all rows from it). Picks/defaults and per-row history: `scene.md` + `own-show-scenes.md`.
+   **Resume (2026-11-04):** scene 1 (library 003) has a local **v11** (0:00–1:09 on Tim's voice v1):
+   `output/own-show/scenes/003-steer-from-anywhere/renders/003_scene1_v11.mp4`, one clip per row in `renders/rows/`.
+   Rows 1–3 OK'd. Fourth-round notes applied to 4c, 4d, 5 and 6: phone tilt and hand grips; one GuoGuo during 4c;
+   row 5 close shot throughout, upper-body popcorn, right-hand eating, side-on left-hand phone and gaze toward it.
+   **Next:** Tim reviews v11; upload to the hub after SSH authentication is restored (current sync rejected).
+   Tim's faster voice cut remains pending. Picks and per-row status: `scene.md` + `own-show-scenes.md`.
    **Engine:** all tryout work is merged on the local branch `tryout/ep1-s002` (worktree `.worktrees/ep1-s002-tryout`; not
    pushed, throwaway → E11). Per-row bank copies + scenes: `003-steer-from-anywhere/toy3d-row{1..6}/`. Render/cut scripts
    (row1_v3/v4, row2, row3, row4, row4c, row4d, row5, row6, sofa1h, row4_cut, rows_cut) were in the session scratchpad
-   and are copied to `003-steer-from-anywhere/scripts/` so the next session can re-render. The bubble text font (Arial
+   and are copied to `003-steer-from-anywhere/scripts/` so the next session can re-render. The v11 rebuild is `scripts/pose_revision_v11.py`; previous v10 remains available. The bubble text font (Arial
    Rounded) is Mac-only. Scene 2's slide is A (numbers); scenes 2–3 wait on Tim's footage.
 
 Housekeeping: the fal key works again (it rendered the r6 Flux pass on 2026-10-13). It's still

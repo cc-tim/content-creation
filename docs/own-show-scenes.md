@@ -14,7 +14,7 @@ when the rig changes, so the entry records what was decided, not just where the 
 |---|---|---|---|---|
 | 001 | Locked in → the lioness → dishes → the idea fades | tryout · animatic v2 (wordless, bulb) — **meets Tim's expectation** (quality bar) | not assigned | `output/own-show/scenes/001-lioness-dishes/` · engine scene `assets/toon/scenes/001-lioness-dishes.yaml` |
 | 002 | Before: the school run (lioness bursts in → you leave → the bulb fades) | tryout · v4 (3D toy, Tim's face A + flat mouth) · **OK'd by Tim 2026-10-29**; daughter = koala round 3 B, not in this scene (no placement pick yet, not blocking) | not assigned (was EP1 scene 1 until 2026-11-02, replaced by 003) | `output/own-show/scenes/002-before-school-run/` (open `index.html`; wording in `scene.md`) |
-| 003 | Steer from anywhere (Claude works at the desk while you're on the sofa / toilet / train; then you just talk to it) | whole scene drafted (v8, 2026-11-03) · rows 1–4 OK'd / notes applied · rows 5–6 in review | EP1 scene 1 (cold open) | `output/own-show/scenes/003-steer-from-anywhere/` (wording in `scene.md`) |
+| 003 | Steer from anywhere (Claude works at the desk while you're on the sofa / toilet / train; then you just talk to it) | local draft v11 (2026-11-04) · rows 1–3 OK'd · fourth-round 4c/4d/5/6 notes applied, awaiting Tim review; hub sync blocked | EP1 scene 1 (cold open) | `output/own-show/scenes/003-steer-from-anywhere/` (wording in `scene.md`) |
 
 ## 001 · Locked in → the lioness → dishes → the idea fades
 
@@ -224,3 +224,8 @@ when the rig changes, so the entry records what was decided, not just where the 
   `lie_side_one` + hold `one` (`toy3d-row4/sofa-1hR3`); 4c A4 (Tim −10°, strap left hand, phone right `show_r`, far-wall window
   band / ceiling / door lines fading outward); row 5 C2 (popcorn; hard cut at 3.2 s to camera `talk34`, pose `lie_voice`, hold
   `voice`, `tim_talk_big`, `soundwaves.js` arcs); row 6 A2 (A → B → smile + bubble → A). Whole scene `renders/003_scene1_v10.mp4`.
+
+- **Round 4 (Tim, 2026-11-04):** 4c phone tilt corrected and GuoGuo removed from the left during the train shot;
+  4d and 6 lift only the right hand, gripping the phone. Row 5 uses the later close shot throughout; popcorn nearer
+  the upper body, right-hand eating, left elbow tucked, phone seen side-on, head and eyes toward it when speaking.
+  Local preview `renders/003_scene1_v11.mp4`, previous v10 kept. Awaiting Tim's review; hub sync rejected by SSH authentication.
