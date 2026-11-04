@@ -248,11 +248,11 @@ rounds 2/3 **too vivid**; wants **thick outline, doodle, rough tie-down — hand
    6. Target scenarios: working, and the future.
    7. Beyond the tool: what (I guess) will matter more.
 
-   **Resume (2026-11-04):** scene 1 (library 003) has a local **v11** (0:00–1:09 on Tim's voice v1):
+   **Resume (2026-11-04):** scene 1 (library 003) has a synced **v11** (0:00–1:09 on Tim's voice v1):
    `output/own-show/scenes/003-steer-from-anywhere/renders/003_scene1_v11.mp4`, one clip per row in `renders/rows/`.
    Rows 1–3 OK'd. Fourth-round notes applied to 4c, 4d, 5 and 6: phone tilt and hand grips; one GuoGuo during 4c;
    row 5 close shot throughout, upper-body popcorn, right-hand eating, side-on left-hand phone and gaze toward it.
-   **Next:** Tim reviews v11; upload to the hub after SSH authentication is restored (current sync rejected).
+   **Next:** Tim reviews v11 on the EP1 board. Dashboard sync completed 2026-11-04 using macOS Keychain SSH authentication.
    Tim's faster voice cut remains pending. Picks and per-row status: `scene.md` + `own-show-scenes.md`.
    **Engine:** all tryout work is merged on the local branch `tryout/ep1-s002` (worktree `.worktrees/ep1-s002-tryout`; not
    pushed, throwaway → E11). Per-row bank copies + scenes: `003-steer-from-anywhere/toy3d-row{1..6}/`. Render/cut scripts
