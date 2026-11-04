@@ -14,7 +14,7 @@ when the rig changes, so the entry records what was decided, not just where the 
 |---|---|---|---|---|
 | 001 | Locked in → the lioness → dishes → the idea fades | tryout · animatic v2 (wordless, bulb) — **meets Tim's expectation** (quality bar) | not assigned | `output/own-show/scenes/001-lioness-dishes/` · engine scene `assets/toon/scenes/001-lioness-dishes.yaml` |
 | 002 | Before: the school run (lioness bursts in → you leave → the bulb fades) | tryout · v4 (3D toy, Tim's face A + flat mouth) · **OK'd by Tim 2026-10-29**; daughter = koala round 3 B, not in this scene (no placement pick yet, not blocking) | not assigned (was EP1 scene 1 until 2026-11-02, replaced by 003) | `output/own-show/scenes/002-before-school-run/` (open `index.html`; wording in `scene.md`) |
-| 003 | Steer from anywhere (Claude works at the desk while you're on the sofa / toilet / train; then you just talk to it) | synced draft v11 (2026-11-04) · rows 1–3 OK'd · fourth-round 4c/4d/5/6 notes applied, awaiting Tim review; dashboard synced | EP1 scene 1 (cold open) | `output/own-show/scenes/003-steer-from-anywhere/` (wording in `scene.md`) |
+| 003 | Steer from anywhere (Claude works at the desk while you're on the sofa / toilet / train; then you just talk to it) | v11 approved by Tim (2026-11-04); dashboard synced | EP1 scene 1 (cold open) | `output/own-show/scenes/003-steer-from-anywhere/` (wording in `scene.md`) |
 
 ## 001 · Locked in → the lioness → dishes → the idea fades
 
@@ -229,3 +229,10 @@ when the rig changes, so the entry records what was decided, not just where the 
   4d and 6 lift only the right hand, gripping the phone. Row 5 uses the later close shot throughout; popcorn nearer
   the upper body, right-hand eating, left elbow tucked, phone seen side-on, head and eyes toward it when speaking.
   Preview `renders/003_scene1_v11.mp4`, previous v10 kept. Awaiting Tim's review; dashboard sync completed 2026-11-04 (macOS Keychain SSH authentication).
+
+- **Scene 1 approved (Tim, 2026-11-04):** “Scene 1 looks good.” Train A stands as the default with its later refinements.
+- **Scene 2 working cut (Tim, 2026-11-04):** use `Documents/scene-002.mov`, bringing up the already-picked numbered PPT
+  when the line enters “Here is what this video gonna talk.” All seven supplied outline points are included and timed
+  to the recording. This take is only to settle layout/content/timing; Tim will replace it with a new version.
+  Keep the recorded ending for now (Tim confirmed); the planned final “OK, let’s jump right in” is not in this take.
+  Working-cut files and timing: `output/own-show/scenes/ep1-s2-outline/scene.md`.

@@ -248,17 +248,20 @@ rounds 2/3 **too vivid**; wants **thick outline, doodle, rough tie-down — hand
    6. Target scenarios: working, and the future.
    7. Beyond the tool: what (I guess) will matter more.
 
-   **Resume (2026-11-04):** scene 1 (library 003) has a synced **v11** (0:00–1:09 on Tim's voice v1):
-   `output/own-show/scenes/003-steer-from-anywhere/renders/003_scene1_v11.mp4`, one clip per row in `renders/rows/`.
-   Rows 1–3 OK'd. Fourth-round notes applied to 4c, 4d, 5 and 6: phone tilt and hand grips; one GuoGuo during 4c;
-   row 5 close shot throughout, upper-body popcorn, right-hand eating, side-on left-hand phone and gaze toward it.
-   **Next:** Tim reviews v11 on the EP1 board. Dashboard sync completed 2026-11-04 using macOS Keychain SSH authentication.
-   Tim's faster voice cut remains pending. Picks and per-row status: `scene.md` + `own-show-scenes.md`.
+   **Resume (2026-11-04):** **Scene 1 v11 approved by Tim** (“Scene 1 looks good”). It remains on the EP1 board.
+   **Scene 2 working cut v1:** uses `/Users/tim/Documents/scene-002.mov` with the already-picked A numbered slide.
+   Full-screen host until “here’s what this video gonna talk” at 0:37.70, then shrink to the bottom-right; seven points
+   reveal at their spoken section starts. The supplied outline includes why build it yourself, the full setup terms,
+   MCP usage, daily scenarios and beyond the tool. Files: `output/own-show/scenes/ep1-s2-outline/` (`scene.md`,
+   `timeline_v1.json`, `renders/scene2_working_v1.mp4`). **This footage is temporary:** Tim will provide a new take
+   after layout, content and timing are settled. Keep the recorded ending for this draft (Tim's confirmation);
+   the planned “OK, let’s jump right in” is absent from the current take. **Next:** Tim reviews the Scene 2 working cut;
+   replace footage and retime after the new version arrives. Scene 3 waits on footage.
    **Engine:** all tryout work is merged on the local branch `tryout/ep1-s002` (worktree `.worktrees/ep1-s002-tryout`; not
    pushed, throwaway → E11). Per-row bank copies + scenes: `003-steer-from-anywhere/toy3d-row{1..6}/`. Render/cut scripts
    (row1_v3/v4, row2, row3, row4, row4c, row4d, row5, row6, sofa1h, row4_cut, rows_cut) were in the session scratchpad
    and are copied to `003-steer-from-anywhere/scripts/` so the next session can re-render. The v11 rebuild is `scripts/pose_revision_v11.py`; previous v10 remains available. The bubble text font (Arial
-   Rounded) is Mac-only. Scene 2's slide is A (numbers); scenes 2–3 wait on Tim's footage.
+   Rounded) is Mac-only. Scene 2's slide is A (numbers); its current footage is a working take, and scene 3 waits on footage.
 
 Housekeeping: the fal key works again (it rendered the r6 Flux pass on 2026-10-13). It's still
 used for Flux images.
