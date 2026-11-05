@@ -14,7 +14,7 @@ when the rig changes, so the entry records what was decided, not just where the 
 |---|---|---|---|---|
 | 001 | Locked in → the lioness → dishes → the idea fades | tryout · animatic v2 (wordless, bulb) — **meets Tim's expectation** (quality bar) | not assigned | `output/own-show/scenes/001-lioness-dishes/` · engine scene `assets/toon/scenes/001-lioness-dishes.yaml` |
 | 002 | Before: the school run (lioness bursts in → you leave → the bulb fades) | tryout · v4 (3D toy, Tim's face A + flat mouth) · **OK'd by Tim 2026-10-29**; daughter = koala round 3 B, not in this scene (no placement pick yet, not blocking) | not assigned (was EP1 scene 1 until 2026-11-02, replaced by 003) | `output/own-show/scenes/002-before-school-run/` (open `index.html`; wording in `scene.md`) |
-| 003 | Steer from anywhere (Claude works at the desk while you're on the sofa / toilet / train; then you just talk to it) | v11 approved by Tim (2026-11-04); dashboard synced | EP1 scene 1 (cold open) | `output/own-show/scenes/003-steer-from-anywhere/` (wording in `scene.md`) |
+| 003 | Steer from anywhere (Claude works at the desk while you're on the sofa / toilet / train; then you just talk to it) | v11 approved; v12 Row 1/5 revision draft (2026-11-05), awaiting review and missing Row 6 note | EP1 scene 1 (cold open) | `output/own-show/scenes/003-steer-from-anywhere/` (wording in `scene.md`) |
 
 ## 001 · Locked in → the lioness → dishes → the idea fades
 
@@ -236,3 +236,8 @@ when the rig changes, so the entry records what was decided, not just where the 
   to the recording. This take is only to settle layout/content/timing; Tim will replace it with a new version.
   Keep the recorded ending for now (Tim confirmed); the planned final “OK, let’s jump right in” is not in this take.
   Working-cut files and timing: `output/own-show/scenes/ep1-s2-outline/scene.md`.
+
+- **Scene 1 revision (Tim, 2026-11-05):** larger Row 1 AI work bubbles to communicate agents working on the desktop;
+  Row 5 eyes “no energy,” plus a top overlay for spoken instruction entering the session and the AI responding.
+  v12 drafts these changes; Row 6 is unchanged because the message ended at its label. Overlay is drafted in Row 5.
+  Current notes, scripts and preview: `output/own-show/scenes/003-steer-from-anywhere/scene.md`.

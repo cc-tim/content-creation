@@ -248,7 +248,7 @@ rounds 2/3 **too vivid**; wants **thick outline, doodle, rough tie-down — hand
    6. Target scenarios: working, and the future.
    7. Beyond the tool: what (I guess) will matter more.
 
-   **Resume (2026-11-04):** **Scene 1 v11 approved by Tim** (“Scene 1 looks good”). It remains on the EP1 board.
+   **Resume (2026-11-04):** **Scene 1:** v11 approved by Tim; **v12 revision draft** applies the 2026-11-05 notes: larger Row 1 AI bubbles, low-energy Row 5 eyes and a wordless spoken-instruction → desktop session → AI response overlay. Row 6 unchanged pending Tim’s missing note. Current draft: `003-steer-from-anywhere/renders/003_scene1_v12.mp4`; v11 retained.
    **Scene 2 working cut v1:** uses `/Users/tim/Documents/scene-002.mov` with the already-picked A numbered slide.
    Full-screen host until “here’s what this video gonna talk” at 0:37.70, then shrink to the bottom-right; seven points
    reveal at their spoken section starts. The supplied outline includes why build it yourself, the full setup terms,
