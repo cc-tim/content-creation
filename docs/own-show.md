@@ -259,7 +259,8 @@ rounds 2/3 **too vivid**; wants **thick outline, doodle, rough tie-down — hand
    replace footage and retime after the new version arrives. **Scene 3 (2026-11-08):** combined plan agreed and posted
    on the dashboard with stable IDs S3-01–S3-07. Three real desktop/mobile demonstration rows lead into four cartoon
    rows using “lose the thread → pick it up again”; the engagement opening is merged into the overload row.
-   Footage and animation production are pending. Details: `own-show-scenes.md` → *EP1 Scene 3* and
+   S3-04/S3-05 cartoon draft v1 and device-frame draft A are ready for review; recordings and S3-06/S3-07 are pending.
+   The desktop remains visible at the same size through S3-01–S3-03. Details: `own-show-scenes.md` → *EP1 Scene 3* and
    `output/own-show/scenes/ep1-s3-continuity/scene.md`.
    **Engine:** all tryout work is merged on the local branch `tryout/ep1-s002` (worktree `.worktrees/ep1-s002-tryout`; not
    pushed, throwaway → E11). Per-row bank copies + scenes: `003-steer-from-anywhere/toy3d-row{1..6}/`. Render/cut scripts
