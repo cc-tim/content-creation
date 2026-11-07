@@ -256,12 +256,17 @@ rounds 2/3 **too vivid**; wants **thick outline, doodle, rough tie-down — hand
    `timeline_v1.json`, `renders/scene2_working_v1.mp4`). **This footage is temporary:** Tim will provide a new take
    after layout, content and timing are settled. Keep the recorded ending for this draft (Tim's confirmation);
    the planned “OK, let’s jump right in” is absent from the current take. **Next:** Tim reviews the Scene 2 working cut;
-   replace footage and retime after the new version arrives. Scene 3 waits on footage.
+   replace footage and retime after the new version arrives. **Scene 3 (2026-11-08):** combined plan agreed and posted
+   on the dashboard with stable IDs S3-01–S3-07. Three real desktop/mobile demonstration rows lead into four cartoon
+   rows using “lose the thread → pick it up again”; the engagement opening is merged into the overload row.
+   Footage and animation production are pending. Details: `own-show-scenes.md` → *EP1 Scene 3* and
+   `output/own-show/scenes/ep1-s3-continuity/scene.md`.
    **Engine:** all tryout work is merged on the local branch `tryout/ep1-s002` (worktree `.worktrees/ep1-s002-tryout`; not
    pushed, throwaway → E11). Per-row bank copies + scenes: `003-steer-from-anywhere/toy3d-row{1..6}/`. Render/cut scripts
    (row1_v3/v4, row2, row3, row4, row4c, row4d, row5, row6, sofa1h, row4_cut, rows_cut) were in the session scratchpad
    and are copied to `003-steer-from-anywhere/scripts/` so the next session can re-render. The v11 rebuild is `scripts/pose_revision_v11.py`; previous v10 remains available. The bubble text font (Arial
-   Rounded) is Mac-only. Scene 2's slide is A (numbers); its current footage is a working take, and scene 3 waits on footage.
+   Rounded) is Mac-only. Scene 2's slide is A (numbers); its current footage is a working take. Scene 3's combined plan
+   is ready; the desktop/mobile source recordings and talking footage are pending.
 
 Housekeeping: the fal key works again (it rendered the r6 Flux pass on 2026-10-13). It's still
 used for Flux images.

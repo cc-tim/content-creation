@@ -15,6 +15,7 @@ when the rig changes, so the entry records what was decided, not just where the 
 | 001 | Locked in → the lioness → dishes → the idea fades | tryout · animatic v2 (wordless, bulb) — **meets Tim's expectation** (quality bar) | not assigned | `output/own-show/scenes/001-lioness-dishes/` · engine scene `assets/toon/scenes/001-lioness-dishes.yaml` |
 | 002 | Before: the school run (lioness bursts in → you leave → the bulb fades) | tryout · v4 (3D toy, Tim's face A + flat mouth) · **OK'd by Tim 2026-10-29**; daughter = koala round 3 B, not in this scene (no placement pick yet, not blocking) | not assigned (was EP1 scene 1 until 2026-11-02, replaced by 003) | `output/own-show/scenes/002-before-school-run/` (open `index.html`; wording in `scene.md`) |
 | 003 | Steer from anywhere (Claude works at the desk while you're on the sofa / toilet / train; then you just talk to it) | v11 approved; v13 Row 1/5/6 revision draft (2026-11-05), awaiting review | EP1 scene 1 (cold open) | `output/own-show/scenes/003-steer-from-anywhere/` (wording in `scene.md`) |
+| EP1 S3 | Stay connected, keep the thread | combined plan agreed (2026-11-08); footage and cartoon production pending | EP1 scene 3 | `output/own-show/scenes/ep1-s3-continuity/scene.md` · dashboard `#s3` |
 
 ## 001 · Locked in → the lioness → dishes → the idea fades
 
@@ -243,3 +244,10 @@ when the rig changes, so the entry records what was decided, not just where the 
   Current notes, scripts and preview: `output/own-show/scenes/003-steer-from-anywhere/scene.md`.
 
 - **Row 6 clarification (Tim, 2026-11-05):** apply Row 5’s instruction/session/AI-response overlay to Row 6 to show the workflow working. v13 places it below “Looks good, proceed,” with the AI continuing to work as Tim resumes straining.
+
+## EP1 Scene 3 · Stay connected, keep the thread
+
+- **Brief (Tim, 2026-11-08):** introduce desktop then mobile screen recordings, showing a synced session and instructions sent while away. Explain why check-ins matter under information overload: attention drifts, the original goal becomes hard to recall, and tracking progress keeps continuity.
+- **Picked:** option 1, “lose the thread → pick it up again,” using cartoon throughout the later part. Merge the short “That engagement is necessary” introduction with the overload beat.
+- **Production references:** S3-01 desktop; S3-02 mobile sync; S3-03 remote instruction; S3-04 engagement + overload; S3-05 original goal fades; S3-06 feeling lost; S3-07 progress check restores continuity. IDs stay stable when timings are added.
+- **Status:** combined plan and supplied narration are on the dashboard. Desktop/mobile recordings and talking footage are pending; cartoon rows are planned, not rendered. Per-row direction, lines and asset needs live in `output/own-show/scenes/ep1-s3-continuity/scene.md`.
