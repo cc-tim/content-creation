@@ -259,7 +259,7 @@ rounds 2/3 **too vivid**; wants **thick outline, doodle, rough tie-down — hand
    replace footage and retime after the new version arrives. **Scene 3 (2026-11-08):** combined plan agreed and posted
    on the dashboard with stable IDs S3-01–S3-07. Three real desktop/mobile demonstration rows lead into four cartoon
    rows using “lose the thread → pick it up again”; the engagement opening is merged into the overload row.
-   All four cartoon rows S3-04–S3-07 are ready together in a 40-second dashboard review draft (2026-11-09); device-frame draft A also awaits review. Recordings are pending.
+   All four cartoon rows S3-04–S3-07 have an artwork revision v2 for review (2026-11-11), including Tim’s icon and laptop-progress feedback. The 40-second timing is provisional; the proposed rocket goal symbol and device-frame draft A await review. Recordings are pending.
    The desktop remains visible at the same size through S3-01–S3-03. Details: `own-show-scenes.md` → *EP1 Scene 3* and
    `output/own-show/scenes/ep1-s3-continuity/scene.md`.
    **Engine:** all tryout work is merged on the local branch `tryout/ep1-s002` (worktree `.worktrees/ep1-s002-tryout`; not
