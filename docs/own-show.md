@@ -258,8 +258,9 @@ rounds 2/3 **too vivid**; wants **thick outline, doodle, rough tie-down — hand
    the planned “OK, let’s jump right in” is absent from the current take. **Next:** Tim reviews the Scene 2 working cut;
    replace footage and retime after the new version arrives. **Scene 3 (2026-11-08):** combined plan agreed and posted
    on the dashboard with stable IDs S3-01–S3-07. Three real desktop/mobile demonstration rows lead into four cartoon
-   rows using “lose the thread → pick it up again”; the engagement opening is merged into the overload row.
-   All four cartoon rows S3-04–S3-07 have an artwork revision v2 for review (2026-11-11), including Tim’s icon and laptop-progress feedback. The 40-second timing is provisional; the proposed rocket goal symbol and device-frame draft A await review. Recordings are pending.
+   rows using “lose the thread → pick it up again”; the latest staging separates desktop focus from sofa distractions.
+   S3-04–S3-07 have desk/sofa staging v4 for review (2026-11-12), following Tim’s revised sequence.
+   The 47-second timing is provisional; creative review, device-frame draft A and recordings remain pending.
    The desktop remains visible at the same size through S3-01–S3-03. Details: `own-show-scenes.md` → *EP1 Scene 3* and
    `output/own-show/scenes/ep1-s3-continuity/scene.md`.
    **Engine:** all tryout work is merged on the local branch `tryout/ep1-s002` (worktree `.worktrees/ep1-s002-tryout`; not
