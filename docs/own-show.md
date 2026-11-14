@@ -259,8 +259,8 @@ rounds 2/3 **too vivid**; wants **thick outline, doodle, rough tie-down — hand
    replace footage and retime after the new version arrives. **Scene 3 (2026-11-08):** combined plan agreed and posted
    on the dashboard with stable IDs S3-01–S3-07. Three real desktop/mobile demonstration rows lead into four cartoon
    rows using “lose the thread → pick it up again”; the latest staging separates desktop focus from sofa distractions.
-   Timing v5 revises S3-05/S3-07 for review (2026-11-14): fixed distraction positions and clearer goal/message phases.
-   S3-04/S3-06 are unchanged.
+   Detail v6 revises S3-06/S3-07 for review (2026-11-15): a plain laptop lid throughout S3-06 and a much larger
+   Claude message in S3-07. The fixed bubble timing is preserved; S3-04/S3-05 are unchanged from v5.
    The 47-second timing is provisional; creative review, device-frame draft A and recordings remain pending.
    The desktop remains visible at the same size through S3-01–S3-03. Details: `own-show-scenes.md` → *EP1 Scene 3* and
    `output/own-show/scenes/ep1-s3-continuity/scene.md`.
