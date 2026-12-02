@@ -16,7 +16,7 @@ when the rig changes, so the entry records what was decided, not just where the 
 | 002 | Before: the school run (lioness bursts in → you leave → the bulb fades) | tryout · v4 (3D toy, Tim's face A + flat mouth) · **OK'd by Tim 2026-10-29**; daughter = koala round 3 B, not in this scene (no placement pick yet, not blocking) | not assigned (was EP1 scene 1 until 2026-11-02, replaced by 003) | `output/own-show/scenes/002-before-school-run/` (open `index.html`; wording in `scene.md`) |
 | 003 | Steer from anywhere (Claude works at the desk while you're on the sofa / toilet / train; then you just talk to it) | v11 approved; v13 Row 1/5/6 revision draft (2026-11-05), awaiting review | EP1 scene 1 (cold open) | `output/own-show/scenes/003-steer-from-anywhere/` (wording in `scene.md`) |
 | EP1 S3 | Stay connected, keep the thread | S3-05/07 fixed thought timing v5 + device frames A awaiting review (2026-11-14); footage pending | EP1 scene 3 | `output/own-show/scenes/ep1-s3-continuity/scene.md` · dashboard `#s3` |
-| Standalone shorts | Twelve independent Toy3D shorts | First-pass animations ready for creative review | Unassigned | [Review gallery](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/review.html) |
+| Standalone scenes | Twelve independent Toy3D scenes, 24.5–27 seconds | Six-beat reference cuts awaiting creative review | Unassigned | [Review gallery](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v2/review.html) |
 
 ## 001 · Locked in → the lioness → dishes → the idea fades
 
@@ -254,19 +254,21 @@ when the rig changes, so the entry records what was decided, not just where the 
 - **Status (2026-11-15):** shrink v7 makes the goal smaller in three smooth steps, one with each distraction pop in S3-05/S3-07. The large Claude message and plain S3-06 lid are preserved; S3-04/S3-06 are unchanged from v6. The 47-second silent cut awaits creative review and recorded narration; device frames A remain pending. Current plan and stable review entry: `output/own-show/scenes/ep1-s3-continuity/scene.md` and `review.html`.
 - **Device continuity (Tim, 2026-11-08):** the S3-01 desktop stays visible through S3-03. Frame draft A uses a satin monitor and graphite phone, with transparent recording openings; three layout stills are on the dashboard for review. The desktop keeps its size, shifting left when mobile enters.
 
-## Standalone shorts · December 2026
+## Standalone scenes · December 2026
 
 > based on the own show way to create animation, brainstorm and create some really random scenes with existing components, characters, ... and feel free to add new ones.
 
-- [Popcorn Forecast](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/review.html#popcorn-forecast)
-- [The Moon in the Dish Rack](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/review.html#moon-in-the-dish-rack)
-- [One Stop Below the Ocean](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/review.html#one-stop-below-the-ocean)
-- [The Koala’s Chalk Door](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/review.html#koalas-chalk-door)
-- [Tim’s Shadow Clocks Off](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/review.html#tims-shadow-clocks-off)
-- [Bean Bot’s Tiny Umbrella](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/review.html#bean-bots-tiny-umbrella)
-- [The Tablecloth Trick](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/review.html#tablecloth-trick)
-- [The Chair Takes a Bow](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/review.html#chair-takes-a-bow)
-- [Something in the Mug](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/review.html#something-in-the-mug)
-- [Heavy Lifting](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/review.html#heavy-lifting)
-- [The Paper Waterfall](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/review.html#paper-waterfall)
-- [The Last Light in the Office](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/review.html#last-light-in-the-office)
+Tim clarified that a scene should run 20–30 seconds. The expanded cuts and chaptered notes cover acting, camera, costume, props, and storytelling.
+
+- [Popcorn Forecast](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v2/review.html#popcorn-forecast)
+- [The Moon in the Dish Rack](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v2/review.html#moon-in-the-dish-rack)
+- [One Stop Below the Ocean](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v2/review.html#one-stop-below-the-ocean)
+- [The Koala’s Chalk Door](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v2/review.html#koalas-chalk-door)
+- [Tim’s Shadow Clocks Off](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v2/review.html#tims-shadow-clocks-off)
+- [Bean Bot’s Tiny Umbrella](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v2/review.html#bean-bots-tiny-umbrella)
+- [The Tablecloth Trick](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v2/review.html#tablecloth-trick)
+- [The Chair Takes a Bow](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v2/review.html#chair-takes-a-bow)
+- [Something in the Mug](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v2/review.html#something-in-the-mug)
+- [Heavy Lifting](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v2/review.html#heavy-lifting)
+- [The Paper Waterfall](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v2/review.html#paper-waterfall)
+- [The Last Light in the Office](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v2/review.html#last-light-in-the-office)
