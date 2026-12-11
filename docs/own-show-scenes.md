@@ -1,21 +1,60 @@
 # Own-show scene library
 
-Every scene idea, tryout or finished scene for Tim's own videos gets an entry here, even if it
-never makes it into a video. Keep Tim's brief in his own words. Rules for how scenes look and
-move are in [`own-show.md`](own-show.md): wordless animation, Tim's doodle look, Hana grammar.
+## EP1 index
 
-**Working files** for episode scenes live in `output/own-show/scenes/<nnn-slug>/`. They are
-not in git. The hub copy is canonical, and the Mac may hold a partial copy. The EP1 board (plot, every
-scene draft, clips, open picks) is `output/own-show/index.html`, served by the dashboard at
-https://dashboard.keeppro.io/output/own-show/index.html. After a Mac render, rsync the scene folder to the hub. Renders go stale
-when the rig changes, so the entry records what was decided, not just where the files are.
+*Work with AI · Hybrid AI Controller*. Use this table for current status and the linked scene plans
+for working detail. The hub holds the authoritative scene files, recordings, and renders under
+`output/own-show/`. GitHub tracks this index and the decision history. The
+[EP1 review board](https://dashboard.keeppro.io/output/own-show/index.html) requires dashboard sign-in.
+
+| Scene | Latest version | Decisions | Open items | Source |
+|---|---|---|---|---|
+| S1 · Steer from anywhere | v13 revision, v11 approved | 3D toy cold open. v13 adds the instruction and response overlay to Row 6. | Review v13 and retime to the new voice take. | [Scene plan](https://dashboard.keeppro.io/output/own-show/scenes/003-steer-from-anywhere/scene.md) · [v13 preview](https://dashboard.keeppro.io/output/own-show/scenes/003-steer-from-anywhere/renders/003_scene1_v13.mp4) |
+| S2 · Intro, title and outline | v1 working cut | Numbered slide A. Reveal the seven points with the recording. | Review the cut, replace the temporary take, and retime. | [Scene plan](https://dashboard.keeppro.io/output/own-show/scenes/ep1-s2-outline/scene.md) · [v1 preview](https://dashboard.keeppro.io/output/own-show/scenes/ep1-s2-outline/renders/scene2_working_v1.mp4) |
+| S3 · Stay connected, keep the thread | v7 cartoon review, device frames A | Each sofa distraction shrinks the goal one step. S3-07 keeps the large Claude message and the goal returns. S3-06 has a plain laptop lid. | Review both parts. Record the desktop and phone demonstrations for S3-01–03 and set final timing to narration. | [Scene plan](https://dashboard.keeppro.io/output/own-show/scenes/ep1-s3-continuity/scene.md) · [Latest cartoon review](https://dashboard.keeppro.io/output/own-show/scenes/ep1-s3-continuity/review.html) · [Device frames](https://dashboard.keeppro.io/output/own-show/scenes/ep1-s3-continuity/device-frames-v1/index.html) |
+| S4 · Mobile reading and voice | Tim's November 15 brief | Compare desktop and mobile text, then switch from Claude to YouTube on the phone. The ending leads into the real design. | Settle the final rows, narration, and visual presentation. | [Scene 4 brief](#scene-4-brief) |
+| Later sections | Outline only | The seven-point outline records the earlier episode structure. | Confirm scene breaks and order as the remaining scenes are developed. | [Episode outline](own-show.md#next-steps-resume-here--planned-on-the-m3-mac) |
+
+### Scene 4 brief
+
+Tim's November 15 brief starts with a dense desktop screen recording, introduces a phone with dense
+text, then switches from Claude to YouTube on the phone to show a change in attention. The ending
+explores listening to a summary and speaking a reply before revealing the design. Tim reordered this
+section and will update the outline later. His verbatim brief is at
+`hub:~/ep1-script-inbox/scene-4-brief.md`.
+
+**Proposal for review.** Use five rows in total. After the two screen-recording rows, show Tim
+listening to a short update, then speaking a direction to the agent. Return to Tim on camera to hand
+off to the real demo. Row count, wording, and staging are open.
+
+### Manuscript handoff
+
+Upload PDF exports by SFTP or SCP to `hub:~/ep1-script-inbox/` using dated filenames such as
+`YYYY-MM-DD-ep1-script.pdf`. Add a time to distinguish multiple exports on the same day. Keep earlier
+exports for comparison. Manuscript PDFs, footage, and renders stay off Git.
+
+| Comparison baseline | SHA-256 |
+|---|---|
+| October 16, 2026 complete manuscript export on Tim's Mac, `~/Documents/Title: [Life with AI] EP1. Hybrid AI Controller.pdf` | `97deb75cf2633c06d7d8aaf83dbc38b94e6fae7e89ed7f6ff65cd9cdb62f16a3` |
+
+On Tim's explicit request, hash the named export, or the latest dated export if no file is named.
+A matching hash means the file is identical. If it differs, compare the manuscript text and visual
+directions with the baseline and report which scenes changed. When asked to update the index, revise
+the affected entries and record the hash of the reviewed export. Treat the manuscript as episode
+source material and the linked plans as the current scene decisions. Update this table when a scene
+version, decision, or open item changes.
+
+## Scene library
+
+Every scene idea, tryout or finished scene for Tim's own videos gets an entry here, even if it
+never makes it into a video. See [`own-show.md`](own-show.md) for the show's visual and motion
+guidelines. After a Mac render, sync the scene folder to the hub. Renders go stale when the rig
+changes, so the entry records what was decided as well as where the files live.
 
 | # | Scene | Status | Episode | Files |
 |---|---|---|---|---|
 | 001 | Locked in → the lioness → dishes → the idea fades | tryout · animatic v2 (wordless, bulb) — **meets Tim's expectation** (quality bar) | not assigned | `output/own-show/scenes/001-lioness-dishes/` · engine scene `assets/toon/scenes/001-lioness-dishes.yaml` |
 | 002 | Before: the school run (lioness bursts in → you leave → the bulb fades) | tryout · v4 (3D toy, Tim's face A + flat mouth) · **OK'd by Tim 2026-10-29**; daughter = koala round 3 B, not in this scene (no placement pick yet, not blocking) | not assigned (was EP1 scene 1 until 2026-11-02, replaced by 003) | `output/own-show/scenes/002-before-school-run/` (open `index.html`; wording in `scene.md`) |
-| 003 | Steer from anywhere (Claude works at the desk while you're on the sofa / toilet / train; then you just talk to it) | v11 approved; v13 Row 1/5/6 revision draft (2026-11-05), awaiting review | EP1 scene 1 (cold open) | `output/own-show/scenes/003-steer-from-anywhere/` (wording in `scene.md`) |
-| EP1 S3 | Stay connected, keep the thread | S3-05/07 fixed thought timing v5 + device frames A awaiting review (2026-11-14); footage pending | EP1 scene 3 | `output/own-show/scenes/ep1-s3-continuity/scene.md` · dashboard `#s3` |
 | Standalone references | Five selected Toy3D studies | Reusable source adopted on master | Unassigned | [Reference assets](#standalone-references--december-2026) |
 
 ## 001 · Locked in → the lioness → dishes → the idea fades
