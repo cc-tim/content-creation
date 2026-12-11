@@ -4,7 +4,7 @@ Every scene idea, tryout or finished scene for Tim's own videos gets an entry he
 never makes it into a video. Keep Tim's brief in his own words. Rules for how scenes look and
 move are in [`own-show.md`](own-show.md): wordless animation, Tim's doodle look, Hana grammar.
 
-**Files** (code, option sheets, renders) live in `output/own-show/scenes/<nnn-slug>/`. They are
+**Working files** for episode scenes live in `output/own-show/scenes/<nnn-slug>/`. They are
 not in git. The hub copy is canonical, and the Mac may hold a partial copy. The EP1 board (plot, every
 scene draft, clips, open picks) is `output/own-show/index.html`, served by the dashboard at
 https://dashboard.keeppro.io/output/own-show/index.html. After a Mac render, rsync the scene folder to the hub. Renders go stale
@@ -16,7 +16,7 @@ when the rig changes, so the entry records what was decided, not just where the 
 | 002 | Before: the school run (lioness bursts in → you leave → the bulb fades) | tryout · v4 (3D toy, Tim's face A + flat mouth) · **OK'd by Tim 2026-10-29**; daughter = koala round 3 B, not in this scene (no placement pick yet, not blocking) | not assigned (was EP1 scene 1 until 2026-11-02, replaced by 003) | `output/own-show/scenes/002-before-school-run/` (open `index.html`; wording in `scene.md`) |
 | 003 | Steer from anywhere (Claude works at the desk while you're on the sofa / toilet / train; then you just talk to it) | v11 approved; v13 Row 1/5/6 revision draft (2026-11-05), awaiting review | EP1 scene 1 (cold open) | `output/own-show/scenes/003-steer-from-anywhere/` (wording in `scene.md`) |
 | EP1 S3 | Stay connected, keep the thread | S3-05/07 fixed thought timing v5 + device frames A awaiting review (2026-11-14); footage pending | EP1 scene 3 | `output/own-show/scenes/ep1-s3-continuity/scene.md` · dashboard `#s3` |
-| Standalone scenes | Twelve independent Toy3D scenes, 24.5–27 seconds | Continuity revisions awaiting creative review | Unassigned | [Review gallery](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v3/review.html) |
+| Standalone references | Five selected Toy3D studies | Reusable source adopted on master | Unassigned | [Reference assets](#standalone-references--december-2026) |
 
 ## 001 · Locked in → the lioness → dishes → the idea fades
 
@@ -254,23 +254,16 @@ when the rig changes, so the entry records what was decided, not just where the 
 - **Status (2026-11-15):** shrink v7 makes the goal smaller in three smooth steps, one with each distraction pop in S3-05/S3-07. The large Claude message and plain S3-06 lid are preserved; S3-04/S3-06 are unchanged from v6. The 47-second silent cut awaits creative review and recorded narration; device frames A remain pending. Current plan and stable review entry: `output/own-show/scenes/ep1-s3-continuity/scene.md` and `review.html`.
 - **Device continuity (Tim, 2026-11-08):** the S3-01 desktop stays visible through S3-03. Frame draft A uses a satin monitor and graphite phone, with transparent recording openings; three layout stills are on the dashboard for review. The desktop keeps its size, shifting left when mobile enters.
 
-## Standalone scenes · December 2026
+## Standalone references · December 2026
 
-> based on the own show way to create animation, brainstorm and create some really random scenes with existing components, characters, ... and feel free to add new ones.
+Tim selected these five for reuse on 2026-12-11. The short-video gallery is retired.
 
-Tim clarified that a scene should run 20–30 seconds. The expanded cuts and chaptered notes cover acting, camera, costume, props, and storytelling.
+| Reference | Reusable elements, look, and action |
+|---|---|
+| [One Stop Below the Ocean](../src/toy3d/web/references/one-stop-below-the-ocean.js) | Train carriage, doors and straps, jellyfish, fish, bubbles, transit token and stop bell. Cool underwater light, rust coat and teal scarf. Tim's strap grip, jellyfish boarding, shared sway, and GuoGuo's stop request. |
+| [The Koala’s Chalk Door](../src/toy3d/web/references/koalas-chalk-door.js) | Fluffy koala, terracotta jacket, lilac backpack, scarf and mitten. Chalk and dust, steps, snowy portal and door. The climb, progressive line drawing, knock, door swing, snowball roll, and mitten handoff. |
+| [Bean Bot’s Tiny Umbrella](../src/toy3d/web/references/bean-bots-tiny-umbrella.js) | Cream Bean Bot, ochre helmet, snail, small umbrella, post-mounted canopy, rain and ripples. Tabletop close-ups, reach and grip, head tilts, and spreading the shelter. |
+| [The Chair Takes a Bow](../src/toy3d/web/references/chair-takes-a-bow.js) | Swivel chair with a hinged seat, sofa, Tim's bow tie and GuoGuo's hat. Stage spotlight, chair push and spin, grounded bow, and audience flipper clap. |
+| [The Paper Waterfall](../src/toy3d/web/references/paper-waterfall.js) | Workshop Bean Bot, paper roll, curved ribbon, saucer and cup. Tracking descent, roll push, ride, jump and grounded landing, step-off, saucer transfer, and sip. |
 
-The continuity pass keeps action on one timeline through camera cuts. Review the rendered frames on both sides of cuts and during prop transfers. For body and prop interactions, look for visible contact, clearance around the face, and a supported landing.
-
-- [Popcorn Forecast](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v3/review.html#popcorn-forecast)
-- [The Moon in the Dish Rack](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v3/review.html#moon-in-the-dish-rack)
-- [One Stop Below the Ocean](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v3/review.html#one-stop-below-the-ocean)
-- [The Koala’s Chalk Door](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v3/review.html#koalas-chalk-door)
-- [Tim’s Shadow Clocks Off](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v3/review.html#tims-shadow-clocks-off)
-- [Bean Bot’s Tiny Umbrella](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v3/review.html#bean-bots-tiny-umbrella)
-- [The Tablecloth Trick](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v3/review.html#tablecloth-trick)
-- [The Chair Takes a Bow](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v3/review.html#chair-takes-a-bow)
-- [Something in the Mug](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v3/review.html#something-in-the-mug)
-- [Heavy Lifting](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v3/review.html#heavy-lifting)
-- [The Paper Waterfall](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v3/review.html#paper-waterfall)
-- [The Last Light in the Office](https://dashboard.keeppro.io/output/own-show/scenes/standalone-shorts/sequences-v3/review.html#last-light-in-the-office)
+The source modules expose their look, set builders, and timed actions. Use one action clock through camera cuts and review character contact, face clearance, and supported landings in rendered frames.

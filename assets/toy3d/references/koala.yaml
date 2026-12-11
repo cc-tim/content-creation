@@ -1,0 +1,31 @@
+# Koala daughter, round 3 B: more realistic: real-koala white chin, chest and ear tufts, a big dark leathery nose, smaller eyes, medium fur. Size S (scale 1.25).
+picked: {date: "2026-10-19", source: "TRYOUT ep1-s002 round 3 B, PICKED by Tim 2026-10-19 (size S): koala daughter, more realistic + fluffy"}
+rig:
+  kind: koala
+  channels: [root.ry, hips.py, body.rx, body.rz, neck.rx, neck.ry,
+             arm_l.j1.rx, arm_l.j1.rz, arm_l.j2.rx, arm_l.j2.rz,
+             arm_r.j1.rx, arm_r.j1.rz, arm_r.j2.rx, arm_r.j2.rz,
+             leg_l.j1.rx, leg_l.j2.rx, leg_r.j1.rx, leg_r.j2.rx, ear_l.rz, ear_r.rz]
+scale: 1.25
+walk: {stride: 0.06, bob: 0.012, sway: 0.08, hip_swing: 0.6, knee: 0.3, arm_swing: 0.5, settle: 6.0}
+palette:
+  fur: "#a3a5a4"
+  fur_dark: "#858888"
+  white: "#f1efe9"
+  ear_inner: "#e6e3db"
+  paw: "#6f7273"
+  nose: "#3a3433"
+  ink: "#120d0b"
+  glint: "#ffffff"
+  blush: "#e49286"
+params:
+  head_r: 0.15
+  head_shape: [1.07, 0.95, 0.9]
+  hips_y: 0.063
+  body: {height: 0.17, width: 0.11, depth: 0.9, chest_deg: 38}
+  eye: {x: 0.42, y: -0.18, r: 0.085, sink: 0.02}
+  nose: {y: -0.42, w: 0.2, h: 0.3, d: 0.12, taper: 0.2, sink: 0.0, tilt: 0.35, roughness: 0.42, clearcoat: 0.5}
+  ear: {x: 1.08, y: 0.5, z: -0.1, r: 0.6, thick: 0.36, yaw: 0.28, roll: 0.3, tuft: 2.2}
+  arm: {upper: 0.04, lower: 0.03, r: 0.026}
+  leg: {upper: 0.025, lower: 0.015, r: 0.034}
+  fur: {len: 0.012, shells: 20, density: 240, roughness: 1.0, droop: -0.35, face: 0.18, paw: 0.5}

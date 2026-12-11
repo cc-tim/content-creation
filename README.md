@@ -312,11 +312,19 @@ uv run pipeline toon sheet tim [--out DIR]                     # character model
 The scene language is the same `toon` scene, with `engine: toy3d`. Python resolves each frame's acting (`src/toy3d/acting.py`). A headless browser draws it with three.js (`src/toy3d/web/`), and the frames stream to ffmpeg. Spec: `docs/superpowers/specs/2026-10-13-toy3d-engine-v0-design.md`.
 - **Bank:** `assets/toy3d/bank/`. It holds GuoGuo v7 (frozen), Tim (hair H3), the lioness, the office set, the cameras, the idea bulb and the bubble, and the look (`style.yaml`, palettes, params).
 - **Scenes:** `assets/toy3d/scenes/` (`001-beat2-break-in`). A scene id resolves in whichever library holds it.
+- **Own Show references:** [the five selected studies](docs/own-show-scenes.md#standalone-references--december-2026) live in `src/toy3d/web/references/`. Each module exports `look`, `buildSet`, and `buildMotion` for scene authoring. The [reference catalog](src/toy3d/web/references/index.js) exposes the shared stage and kit.
 
 ```bash
 uv run playwright install chromium                         # once per machine: the pinned Chrome for Testing build
 uv run pipeline toon validate 001-beat2-break-in           # loads against the toy3d bank (the file's engine)
 uv run pipeline toon render 001-beat2-break-in [--stills 2.4,4.0] [--width 1280 --height 720] [--out DIR]
+```
+
+Sample the references with the pinned Toy3D browser:
+
+```bash
+uv run python -m toy3d.reference
+uv run python -m toy3d.reference chair-takes-a-bow --time 11.7 --out tmp/chair-bow.png
 ```
 
 | Topic | Rule |

@@ -8,7 +8,7 @@ import {
 } from './core.js';
 
 // ---- shell fur (deterministic): offset shells; a per-strand hash of the rest position decides strand height ----
-const FUR_HOOK = function (sh) {
+export const FUR_HOOK = function (sh) {
   const u = this.userData;
   Object.assign(sh.uniforms, { uShell: { value: u.k }, uFurLen: u.len, uFurPush: u.push, uDensity: { value: u.density }, uTwist: u.twist, uTwistY: u.twistY });
   sh.vertexShader = 'attribute float furScale; uniform float uShell; uniform float uFurLen; uniform vec3 uFurPush; uniform float uTwist; uniform vec2 uTwistY; varying vec3 vFurPos;\n' + sh.vertexShader
