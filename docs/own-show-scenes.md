@@ -9,7 +9,7 @@ for working detail. The hub holds the authoritative scene files, recordings, and
 
 | Scene | Latest version | Decisions | Open items | Source |
 |---|---|---|---|---|
-| S1 · Steer from anywhere | v13 revision, v11 approved | 3D toy cold open. v13 adds the instruction and response overlay to Row 6. | Review v13 and retime to the new voice take. | [Scene plan](https://dashboard.keeppro.io/output/own-show/scenes/003-steer-from-anywhere/scene.md) · [v13 preview](https://dashboard.keeppro.io/output/own-show/scenes/003-steer-from-anywhere/renders/003_scene1_v13.mp4) |
+| S1 · Build the connection | v14 silent draft · v11 approved | Three rows show local and cloud access, isolate the connection, then swap the assistant and worker independently. | Tim reviews the animation and records revised lines. Retime to his take. | [v14 storyboard](https://dashboard.keeppro.io/output/own-show/scenes/003-steer-from-anywhere/renders/connection-v14/scene.md) · [Play all or by row](https://dashboard.keeppro.io/output/own-show/scenes/003-steer-from-anywhere/renders/connection-v14/index.html) |
 | S2 · Intro, title and outline | v1 working cut | Numbered slide A. Reveal the seven points with the recording. | Review the cut, replace the temporary take, and retime. | [Scene plan](https://dashboard.keeppro.io/output/own-show/scenes/ep1-s2-outline/scene.md) · [v1 preview](https://dashboard.keeppro.io/output/own-show/scenes/ep1-s2-outline/renders/scene2_working_v1.mp4) |
 | S3 · Stay connected, keep the thread | v7 cartoon review, device frames A | Each sofa distraction shrinks the goal one step. S3-07 keeps the large Claude message and the goal returns. S3-06 has a plain laptop lid. | Review both parts. Record the desktop and phone demonstrations for S3-01–03 and set final timing to narration. | [Scene plan](https://dashboard.keeppro.io/output/own-show/scenes/ep1-s3-continuity/scene.md) · [Latest cartoon review](https://dashboard.keeppro.io/output/own-show/scenes/ep1-s3-continuity/review.html) · [Device frames](https://dashboard.keeppro.io/output/own-show/scenes/ep1-s3-continuity/device-frames-v1/index.html) |
 | S4 · Mobile reading and voice | Tim's November 15 brief | Compare desktop and mobile text, then switch from Claude to YouTube on the phone. The ending leads into the real design. | Settle the final rows, narration, and visual presentation. | [Scene 4 brief](#scene-4-brief) |
@@ -284,6 +284,8 @@ changes, so the entry records what was decided as well as where the files live.
   Current notes, scripts and preview: `output/own-show/scenes/003-steer-from-anywhere/scene.md`.
 
 - **Row 6 clarification (Tim, 2026-11-05):** apply Row 5’s instruction/session/AI-response overlay to Row 6 to show the workflow working. v13 places it below “Looks good, proceed,” with the AI continuing to work as Tim resumes straining.
+
+- **Scene 1 cold open (2026-12-12)** · v14 reuses the desk and walk-away animation. The first worker keeps running through the assistant change and finishes before a new task gets a different worker. The 39-second draft ends at the cut to Tim’s existing introduction. Review the outline after Scene 1. Keep the [earlier plan](https://dashboard.keeppro.io/output/own-show/scenes/003-steer-from-anywhere/scene.md), approved v11, v13, sofa and train material for reuse.
 
 ## EP1 Scene 3 · Stay connected, keep the thread
 
